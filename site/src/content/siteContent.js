@@ -14,15 +14,16 @@ export const page = {
 }
 
 export const preparationNotice =
-  'Donations support preparation of the Foundation (equipment, training, organisation). Operational rescue services have not commenced.'
+  'Donations support preparation of the Foundation (equipment, training, organisation). Operational rescue services have not commenced. The Foundation is now known as Jodidaar Youth Foundation (formerly Bircom Search and Rescue Foundation), effective 1 December 2026.'
 
 export const introParagraphs = [
   'You will land on this site if you have opted to donate to the foundation.',
   'The bank details of the Foundation are as follows:',
+  'Account holder name: Jodidaar Youth Foundation (formerly Bircom Search and Rescue Foundation). Name change effective 1 December 2026. Bank account numbers remain unchanged.',
 ]
 
 export const bankDetails = {
-  accountName: 'Bircom Search and Rescue Foundation',
+  accountName: 'Jodidaar Youth Foundation',
   accountNumber: '50200111781921',
   ifsc: 'HDFC0001292',
   bank: 'HDFC Bank Ltd.',

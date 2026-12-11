@@ -54,7 +54,7 @@ function App() {
 
         <div className="header-logos" aria-label="Bircom Foundation and community">
           <a href={SAR_URL} rel="noopener noreferrer">
-            <img src="/Bircom_SAR_F_Logo.png" alt="Bircom Search and Rescue Foundation" />
+            <img src="/Bircom_SAR_F_Logo.png" alt="Jodidaar Youth Foundation (formerly Bircom SAR Foundation)" />
           </a>
           <a href={BIRCOM_IN_URL} rel="noopener noreferrer">
             <img
@@ -183,7 +183,7 @@ function App() {
       </main>
 
       <footer>
-        <p>© {new Date().getFullYear()} Bircom Search and Rescue Foundation</p>
+        <p>© {new Date().getFullYear()} Jodidaar Youth Foundation (formerly Bircom Search and Rescue Foundation)</p>
         <p>CIN {CIN}</p>
         <p>
           <a href={SAR_URL} rel="noopener noreferrer">
